@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="fqe7e73ha6OFQAlkNSgl">
+    <mxGraphModel dx="2935" dy="1600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-9" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#82b366;strokeWidth=1;fontSize=13;fillColor=#d5e8d4;" value="START" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-11" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;Parent submits admission enquiry&#xa;&#xa;" vertex="1">
+          <mxGeometry height="50" width="120" x="340" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-12" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Admission team registers student details" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-17" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;&lt;div&gt;&lt;p&gt;Admission team verifies documents&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-14" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="System stores documents and updates status" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-13" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Parent uploads required documents" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-26" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;libavoidRouting=1;entryX=0.62;entryY=-0.078;entryDx=0;entryDy=0;entryPerimeter=0;" target="TOzPw5MIg9HO9VuTsIow-18">
+          <mxGeometry relative="1" x="0.0377" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="730" />
+              <mxPoint x="194.4" y="730" />
+            </Array>
+            <mxPoint x="190.0000000000001" y="710.2258064516129" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-31" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;libavoidRouting=1;">
+          <mxGeometry relative="1" x="0.4138" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="730" />
+            </Array>
+            <mxPoint x="400.0000000000001" y="660" as="sourcePoint" />
+            <mxPoint x="600" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-15" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Documents complete &amp;amp; valid&amp;nbsp;" vertex="1">
+          <mxGeometry height="100" width="120" x="340" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-28" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-18" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;Notify parent about missing or invalid documents&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Parent resubmits documents" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-39" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-32" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Admission staff approves application" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-40" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-34" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="System activates student account" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-41" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-35" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="System sends secure activation notification" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-42" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-36" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Academic team assigns class" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-43" edge="1" parent="1" source="TOzPw5MIg9HO9VuTsIow-37" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="TOzPw5MIg9HO9VuTsIow-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="System notifies parent and student" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="TOzPw5MIg9HO9VuTsIow-38" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;strong&gt;END – Student starts classes&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="540" y="1220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
